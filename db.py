@@ -37,7 +37,7 @@ def crear_tablas():
         CREATE TABLE IF NOT EXISTS citas (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             cliente_id INTEGER NOT NULL,
-            fecha TEXT NOT NULL,
+            fecha DATE NOT NULL,
             peso REAL,
             altura REAL,
             imc REAL,

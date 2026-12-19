@@ -1,5 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
+from tkcalendar import DateEntry
 
 import db
 
@@ -67,8 +68,8 @@ combo_cliente.grid(row=0, column=1, padx=10, pady=5, sticky="w")
 ttk.Label(tab_citas, text="Notas:").grid(row=4, column=0, padx=10, pady=5, sticky="ne")
 texto_notas = tk.Text(tab_citas, height=4, width=30)
 texto_notas.grid(row=4, column=1, padx=10, pady=5, sticky="w")
-ttk.Label(tab_citas, text="Fecha (AAAA-MM-DD):").grid(row=1, column=0, padx=10, pady=5, sticky="e")
-entrada_fecha = ttk.Entry(tab_citas)
+ttk.Label(tab_citas, text="Fecha:").grid(row=1, column=0, padx=10, pady=5, sticky="e")
+entrada_fecha = DateEntry(tab_citas, date_pattern="yyyy-mm-dd", state="readonly", width=12)
 entrada_fecha.grid(row=1, column=1, padx=10, pady=5, sticky="w")
 ttk.Label(tab_citas, text="Peso (kg):").grid(row=2, column=0, padx=10, pady=5, sticky="e")
 entrada_peso = ttk.Entry(tab_citas)
@@ -84,7 +85,23 @@ def actualizar_combo():
         opciones.append(f"{cliente[0]} - {cliente[1]}")
     combo_cliente["values"] = opciones
 actualizar_combo()
-ttk.Button(tab_citas, text="Guardar cita").grid(row=5, column=0, columnspan=2, pady=10)
+
+def guardar_cita():
+
+    fecha = entrada_fecha.get()
+    seleccion = combo_cliente.get()
+    if seleccion == "":
+        messagebox.showwarning("Falta el cliente", "Elige un cliente")
+        return
+
+    cliente_id = int(seleccion.split(" - ")[0])
+
+
+
+ttk.Button(tab_citas, text="Guardar cita", command=guardar_cita).grid(row=5, column=0, columnspan=2, pady=10)
+
+
+
 
 ttk.Label(tab_resumen, text="Aquí va el Resumen").pack(pady=20)
 
