@@ -1,6 +1,7 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
 from tkcalendar import DateEntry
+from datetime import date
 
 import db
 
@@ -86,6 +87,12 @@ def actualizar_combo():
     combo_cliente["values"] = opciones
 actualizar_combo()
 
+
+def convertir_numero(texto):
+    if texto =="":
+        return None
+    return float(texto.replace(",", "."))
+
 def guardar_cita():
 
     fecha = entrada_fecha.get()
@@ -95,6 +102,31 @@ def guardar_cita():
         return
 
     cliente_id = int(seleccion.split(" - ")[0])
+
+    try:
+        peso = convertir_numero(entrada_peso.get().strip())
+        altura = convertir_numero(entrada_altura.get().strip())
+    except ValueError:
+        messagebox.showwarning("Dato invalido", "Peso y altura deben ser números")
+        return
+
+    if peso is not None and peso <= 0:
+        messagebox.showwarning("Dato inválido", "El peso debe ser mayor que cero")
+        return
+
+    if altura is not None and (altura <= 0 or altura > 3):
+        messagebox.showwarning("Dato inválido", "Escribe la altura en metros, por ejemplo 1.70")
+        return
+
+    notas = texto_notas.get("1.0", "end").strip()
+
+    db.agregar_cita(cliente_id, fecha, peso, altura, notas)
+
+    messagebox.showinfo("Listo", "Cita guardada")
+    entrada_fecha.set_date(date.today())
+    entrada_peso.delete(0, "end")
+    entrada_altura.delete(0, "end")
+    texto_notas.delete("1.0", "end")
 
 
 
