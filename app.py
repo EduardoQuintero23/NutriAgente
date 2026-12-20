@@ -87,7 +87,6 @@ def actualizar_combo():
     combo_cliente["values"] = opciones
 actualizar_combo()
 
-
 def convertir_numero(texto):
     if texto =="":
         return None
@@ -127,15 +126,42 @@ def guardar_cita():
     entrada_peso.delete(0, "end")
     entrada_altura.delete(0, "end")
     texto_notas.delete("1.0", "end")
+    cargar_resumen()
 
 
+tabla_resumen = ttk.Treeview(tab_resumen, columns=("cliente", "fecha", "peso", "altura", "imc", "notas"), show="headings")
+tabla_resumen.heading("cliente", text="Cliente")
+tabla_resumen.heading("fecha", text="Fecha")
+tabla_resumen.heading("peso", text="Peso (kg)")
+tabla_resumen.heading("altura", text="Altura (m)")
+tabla_resumen.heading("imc", text="IMC")
+tabla_resumen.heading("notas", text="Notas")
+tabla_resumen.column("cliente", width=120)
+tabla_resumen.column("fecha", width=90)
+tabla_resumen.column("peso", width=80)
+tabla_resumen.column("altura", width=80)
+tabla_resumen.column("imc", width=60)
+tabla_resumen.column("notas", width=200)
+tabla_resumen.grid(row=0, column=0, padx=10, pady=10, sticky="nsew")
+tab_resumen.rowconfigure(0, weight=1)
+tab_resumen.columnconfigure(0, weight=1)
 
-ttk.Button(tab_citas, text="Guardar cita", command=guardar_cita).grid(row=5, column=0, columnspan=2, pady=10)
+def texto(valor):
+    if valor is None:
+        return ""
+    return valor
 
+def cargar_resumen():
+    for fila in tabla_resumen.get_children():
+        tabla_resumen.delete(fila)
 
+    for cita in db.obtener_citas():
+        nombre, fecha, peso, altura, imc, notas = cita
+        if imc is not None:
+            imc = round(imc, 1)
+        tabla_resumen.insert("", "end", values=(nombre, fecha, texto(peso), texto(altura), texto(imc), notas))
+cargar_resumen()
 
-
-ttk.Label(tab_resumen, text="Aquí va el Resumen").pack(pady=20)
 
 
 
