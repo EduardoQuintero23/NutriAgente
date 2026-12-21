@@ -128,6 +128,7 @@ def guardar_cita():
     texto_notas.delete("1.0", "end")
     cargar_resumen()
 
+ttk.Button(tab_citas, text="Guardar cita", command=guardar_cita).grid(row=6, column=0, columnspan=2, pady=10)
 
 tabla_resumen = ttk.Treeview(tab_resumen, columns=("cliente", "fecha", "peso", "altura", "imc", "notas"), show="headings")
 tabla_resumen.heading("cliente", text="Cliente")

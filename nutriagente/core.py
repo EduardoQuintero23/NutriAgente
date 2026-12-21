@@ -1,0 +1,1 @@
+#Reglas, validaciones, usarios y almacenamiento SQLite
