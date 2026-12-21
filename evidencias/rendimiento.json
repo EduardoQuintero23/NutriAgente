@@ -1,0 +1,162 @@
+{
+    "sistema": "NutriAgente",
+    "fecha_medicion": "2026-12-20T21:25:21-07:00",
+    "base_datos": "nutriologo.db",
+    "tablas": [
+        "clientes",
+        "citas"
+    ],
+    "clientes_de_prueba_utilizados": 3,
+    "total_busquedas": 20,
+    "limite_aceptacion_ms": 5000.0,
+    "tiempo_promedio_ms": 0.033365,
+    "tiempo_minimo_ms": 0.0295,
+    "tiempo_maximo_ms": 0.0642,
+    "percentil_95_ms": 0.043015,
+    "busquedas_dentro_del_limite": 20,
+    "tasa_cumplimiento_porcentaje": 100.0,
+    "tipo_medicion": "consulta SQL SQLite con LEFT JOIN entre clientes y citas",
+    "nota": "Mide la consulta SQL, no el tiempo de respuesta visual de la interfaz.",
+    "resultados": [
+        {
+            "numero": 1,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0408,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 2,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0419,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 3,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0322,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 4,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0312,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 5,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0304,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 6,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0303,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 7,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0302,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 8,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0298,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 9,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0303,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 10,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0304,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 11,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0301,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 12,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0642,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 13,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0307,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 14,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0299,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 15,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0301,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 16,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0343,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 17,
+            "cliente_id": 2,
+            "tiempo_ms": 0.0297,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 18,
+            "cliente_id": 3,
+            "tiempo_ms": 0.0295,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 19,
+            "cliente_id": 1,
+            "tiempo_ms": 0.0313,
+            "citas_encontradas": 1,
+            "filas_devuelta": 1
+        },
+        {
+            "numero": 20,
+            "cliente_id": 2,
+            "tiempo_ms": 0.03,
+            "citas_encontradas": 0,
+            "filas_devuelta": 1
+        }
+    ]
+}

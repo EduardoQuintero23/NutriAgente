@@ -1,0 +1,107 @@
+NUTRIAGENTE - REGISTRO DE PRUEBAS MANUALES (NO AUTOMATIZADAS)
+Fecha: 2026-12-20T21:34:18-07:00
+Equipo: Windows del equipo de trabajo (verificar antes de entregar)
+Pacientes: tres registros ficticios.
+
+Casos registrados: 20; aprobados: 12; fallidos: 0; no ejecutados/no disponibles: 8
+El estado de cada prueba se registro por la persona que ejecuta la prueba.
+
+CP-01 | Abrir la aplicacion
+Esperado: Aparece una ventana utilizable.
+Resultado: APROBADA
+Observacion: La aplicación ejecutó sin contratiempos
+
+CP-02 | Iniciar sesion con usuario autorizado
+Esperado: Permite acceso si la funcion existe.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: De momento no existe login para el prototipo
+
+CP-03 | Intentar iniciar sesion con contrasena incorrecta
+Esperado: Rechaza el acceso si la funcion existe.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: Mismo caso CP-02
+
+CP-04 | Localizar paciente ficticio 1
+Esperado: Localiza el registro correcto.
+Resultado: APROBADA
+Observacion: Los pacientes se encuentran correctamente registrados
+
+CP-05 | Localizar paciente ficticio 2
+Esperado: Localiza el registro correcto.
+Resultado: APROBADA
+Observacion: Mismo caso CP-04
+
+CP-06 | Localizar paciente ficticio 3
+Esperado: Localiza el registro correcto.
+Resultado: APROBADA
+Observacion: Mismo caso CP-04
+
+CP-07 | Buscar un nombre que no existe
+Esperado: No muestra un paciente equivocado.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: De momento no existen búsquedas
+
+CP-08 | Abrir el listado de citas
+Esperado: Muestra agenda o citas existentes.
+Resultado: APROBADA
+Observacion: El resumen muestra todas las citas registradas correctamente
+
+CP-09 | Crear una cita para paciente ficticio 1
+Esperado: La cita aparece al guardarse.
+Resultado: APROBADA
+Observacion: La cita se genera correctamente aún si un dato no está disponible a excepción de cliente y fecha de cita, el resto puede ser nulo
+
+CP-10 | Crear una cita para paciente ficticio 2
+Esperado: La cita aparece al guardarse.
+Resultado: APROBADA
+Observacion: Mismo caso CP-10
+
+CP-11 | Crear una cita para paciente ficticio 3
+Esperado: La cita aparece al guardarse.
+Resultado: APROBADA
+Observacion: Mismo caso CP-10
+
+CP-12 | Intentar crear dos citas en mismo horario
+Esperado: El sistema rechaza horario duplicado si fue implementado.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: De momento no existe selección de horario, solamente fecha
+
+CP-13 | Consultar una cita guardada
+Esperado: Se muestran sus datos.
+Resultado: APROBADA
+Observacion: Todas las citas guardadas se muestran correctamente en la pestaña resumen
+
+CP-14 | Cerrar y volver a abrir agenda
+Esperado: Las citas guardadas permanecen.
+Resultado: APROBADA
+Observacion: Las citas se guardan correctamente en la base de datos y es consistente en todo momento
+
+CP-15 | Crear consulta para paciente ficticio 1
+Esperado: La consulta queda asociada al paciente.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: No es posible generar consultas
+
+CP-16 | Crear consulta para paciente ficticio 2
+Esperado: La consulta queda asociada al paciente.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: Mismo caso CP-15
+
+CP-17 | Crear consulta para paciente ficticio 3
+Esperado: La consulta queda asociada al paciente.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: Mismo caso CP-15
+
+CP-18 | Intentar guardar consulta con campo obligatorio vacio
+Esperado: Se rechaza o informa el dato faltante.
+Resultado: APROBADA
+Observacion: Al guardar una cita sin un campo obligatorio se muestran los mensajes de error correspondientes y no se crea una cita
+
+CP-19 | Abrir una consulta guardada
+Esperado: La informacion coincide con lo registrado.
+Resultado: NO EJECUTADA/NO DISPONIBLE
+Observacion: No es posible generar consultas
+
+CP-20 | Cerrar y reabrir la aplicacion
+Esperado: Las citas y consultas siguen disponibles.
+Resultado: APROBADA
+Observacion: Todos los datos de clientes y citas permaneces de forma correcta almacenados sin importar las veces que se abre y cierra el software

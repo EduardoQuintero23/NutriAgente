@@ -1,0 +1,45 @@
+NUTRIAGENTE - MEDICION DE 20 BUSQUEDAS
+================================================
+Fecha de medicion: 2026-12-20T21:25:21-07:00
+Base de datos: nutriologo.db
+Tablas consultadas: clientes y citas
+Clientes de prueba utilizados: 3
+Tipo de medicion: consulta SQLite con relacion clientes-citas
+Modo de acceso: solo lectura
+Limite de aceptacion: 5000.000 ms
+
+RESULTADOS INDIVIDUALES
+------------------------------------------------
+Busqueda 01 | Cliente ID 1 | 0.040800 ms | Citas encontradas: 1
+Busqueda 02 | Cliente ID 2 | 0.041900 ms | Citas encontradas: 0
+Busqueda 03 | Cliente ID 3 | 0.032200 ms | Citas encontradas: 0
+Busqueda 04 | Cliente ID 1 | 0.031200 ms | Citas encontradas: 1
+Busqueda 05 | Cliente ID 2 | 0.030400 ms | Citas encontradas: 0
+Busqueda 06 | Cliente ID 3 | 0.030300 ms | Citas encontradas: 0
+Busqueda 07 | Cliente ID 1 | 0.030200 ms | Citas encontradas: 1
+Busqueda 08 | Cliente ID 2 | 0.029800 ms | Citas encontradas: 0
+Busqueda 09 | Cliente ID 3 | 0.030300 ms | Citas encontradas: 0
+Busqueda 10 | Cliente ID 1 | 0.030400 ms | Citas encontradas: 1
+Busqueda 11 | Cliente ID 2 | 0.030100 ms | Citas encontradas: 0
+Busqueda 12 | Cliente ID 3 | 0.064200 ms | Citas encontradas: 0
+Busqueda 13 | Cliente ID 1 | 0.030700 ms | Citas encontradas: 1
+Busqueda 14 | Cliente ID 2 | 0.029900 ms | Citas encontradas: 0
+Busqueda 15 | Cliente ID 3 | 0.030100 ms | Citas encontradas: 0
+Busqueda 16 | Cliente ID 1 | 0.034300 ms | Citas encontradas: 1
+Busqueda 17 | Cliente ID 2 | 0.029700 ms | Citas encontradas: 0
+Busqueda 18 | Cliente ID 3 | 0.029500 ms | Citas encontradas: 0
+Busqueda 19 | Cliente ID 1 | 0.031300 ms | Citas encontradas: 1
+Busqueda 20 | Cliente ID 2 | 0.030000 ms | Citas encontradas: 0
+
+RESUMEN
+------------------------------------------------
+Total de busquedas: 20
+Tiempo promedio: 0.033365 ms
+Tiempo minimo: 0.029500 ms
+Tiempo maximo: 0.064200 ms
+Percentil 95 (P95): 0.043015 ms
+Busquedas dentro del limite: 20/20
+Tasa de cumplimiento: 100.00 %
+
+NOTA: Los tiempos corresponden a la ejecucion de la consulta SQL
+en este equipo. No representan el tiempo de respuesta visual de la interfaz.
